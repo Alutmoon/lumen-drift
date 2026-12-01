@@ -1,0 +1,1 @@
+{"description":"Lumen Drift — a lantern-moth arcade game. Your light is your life, your weapon and your score.","license":"MIT","name":"lumen-drift","scripts":{"build":"node main.ts","start":"node serve.ts"},"type":"module","version":"1.0.0"}
